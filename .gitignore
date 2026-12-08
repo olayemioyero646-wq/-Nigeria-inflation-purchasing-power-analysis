@@ -1,0 +1,33 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code workspace settings
+.vscode/
+/data/raw/nbs_cpi/
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Local archive - not part of published project
+/archive/

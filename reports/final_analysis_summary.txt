@@ -1,0 +1,93 @@
+===========================================================================
+NIGERIA: INFLATION AND CHANGING PURCHASING POWER
+FINAL ANALYTICAL SUMMARY
+===========================================================================
+
+1. HEADLINE, FOOD AND CORE INFLATION
+
+All Items:
+  Latest observation: October 2026
+  Latest YoY inflation: 14.06%
+  Historical average YoY inflation: 14.30%
+  Highest observed YoY inflation: 47.56%
+  Peak date: January 1996
+
+Food:
+  Latest observation: October 2026
+  Latest YoY inflation: 19.13%
+  Historical average YoY inflation: 15.03%
+  Highest observed YoY inflation: 50.23%
+  Peak date: January 1996
+
+Core Index:
+  Latest observation: October 2026
+  Latest YoY inflation: 10.78%
+  Historical average YoY inflation: 12.22%
+  Highest observed YoY inflation: 38.38%
+  Peak date: January 1996
+
+
+2. FOOD VS HEADLINE INFLATION
+
+Comparable months: 370
+Months food inflation exceeded headline: 243
+Percentage of comparable months: 65.68%
+Average food-headline gap: 0.73 percentage points
+Largest gap: 20.42 percentage points
+Date of largest gap: September 2001
+
+
+3. OCTOBER 2026 EXPENDITURE CATEGORY RANKING
+
+1. Restaurants and Accommodation Services: 18.73%
+
+2. Food and Non-Alcoholic Beverages: 18.64%
+
+3. Housing, Water, Electricity, Gas and Other Fuels: 14.97%
+
+4. Personal Care, Social Protection and Miscellaneous Goods and Services: 12.26%
+
+5. Transport: 11.48%
+
+6. Health: 9.61%
+
+7. Education Services: 7.11%
+
+8. Information and Communication: 5.27%
+
+9. Recreation, Sport and Culture: 4.46%
+
+10. Alcoholic Beverages, Tobacco and Narcotics: 2.95%
+
+11. Furnishings, Household Equipment and Routine Household Maintenance: 2.27%
+
+12. Insurance and Financial Services: 1.35%
+
+13. Clothing and Footwear: 0.40%
+
+
+4. REAL MINIMUM WAGE
+
+Baseline date: March 2011
+Latest date: October 2026
+Baseline nominal wage: NGN 18,000.00
+Latest nominal wage: NGN 70,000.00
+Baseline real wage: NGN 18,000.00
+Latest real wage: NGN 7,393.74
+Change in real wage: -58.92%
+Latest purchasing power index: 41.08
+Purchasing power change: -58.92%
+
+
+5. METHODOLOGICAL LIMITATIONS
+
+- CPI measures changes in consumer prices, not individual household expenditure.
+- Category inflation rates are not weighted contributions to headline inflation.
+- Real minimum wage is a CPI-adjusted statutory wage proxy.
+- Statutory wage rates do not establish the actual wages received by every worker.
+- The analysis does not directly measure household poverty or affordability.
+- Historical averages reflect the available observations for each measure.
+
+===========================================================================
+END OF ANALYTICAL SUMMARY
+===========================================================================
